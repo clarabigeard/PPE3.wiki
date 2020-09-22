@@ -43,7 +43,7 @@ CREATE TABLE categorie(
 
 CREATE TABLE vente(
    idVente VARCHAR(50),
-   date_Vente DATE,
+   dateVente DATE,
    idClient INT NOT NULL,
    idPersonnel INT NOT NULL,
    CONSTRAINT PK_vente PRIMARY KEY(idVente),
