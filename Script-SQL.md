@@ -22,7 +22,7 @@ CREATE TABLE client(
    nomClient VARCHAR(50),
    prenomClient VARCHAR(50),
    emailClient VARCHAR(50),
-   telClient INT,
+   telClient VARCHAR(50),
    CONSTRAINT PK_client PRIMARY KEY(idClient)
 );
 
@@ -33,7 +33,7 @@ CREATE TABLE categorie(
 );
 
 CREATE TABLE vente(
-   idVente VARCHAR(50),
+   idVente INT AUTO_INCREMENT,
    dateVente DATE,
    idClient INT NOT NULL,
    idPersonnel INT NOT NULL,
@@ -44,8 +44,8 @@ CREATE TABLE vente(
 
 CREATE TABLE bon_commande(
    idBonCommande INT AUTO_INCREMENT,
-   facture TINYINT(1),
-   idVente VARCHAR(50) NOT NULL,
+   facture BLOB,
+   idVente INT NOT NULL,
    CONSTRAINT PK_bon_commande PRIMARY KEY(idBonCommande),
    CONSTRAINT AK_bon_commande UNIQUE(idVente),
    CONSTRAINT FK_bon_commande_vente FOREIGN KEY(idVente) REFERENCES vente(idVente)
@@ -65,7 +65,7 @@ CREATE TABLE produit(
 
 CREATE TABLE comprendre(
    idProduit INT,
-   idVente VARCHAR(50),
+   idVente INT,
    quantiter INT,
    CONSTRAINT PK_comprendre PRIMARY KEY(idProduit, idVente),
    CONSTRAINT FK_comprendre_produit FOREIGN KEY(idProduit) REFERENCES produit(idProduit),
