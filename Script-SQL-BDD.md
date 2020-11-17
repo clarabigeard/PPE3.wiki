@@ -56,7 +56,7 @@ CREATE TABLE produit(
    libelleProduit VARCHAR(50),
    prix VARCHAR(50),
    stock INT,
-   image VARCHAR(50),
+   image VARCHAR(255),
    popularite INT,
    idCategorie INT NOT NULL,
    CONSTRAINT PK_produit PRIMARY KEY(idProduit),
