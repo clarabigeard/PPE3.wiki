@@ -14,7 +14,7 @@ INSERT INTO client
 VALUES (1,'Granger','Hermione','missJeSaisTout@gmail.com',0666666666),(2,'Weasley','Ronald','cracheLimace@gmail.com',0666666667),(3,'Potter','Harry','leSurvivant@gmail.com',0666666668),(4,'Lovegood','Luna','loveMoon@gmail.com',0666666669);
 
 INSERT INTO vente
-VALUES (1,'2020-10-31',1,2),(2,'2020-11-31',2,2);
+VALUES (1,'2020-10-31',1,2),(2,'2020-11-30',2,2);
 
 INSERT INTO comprendre
 VALUES (3,1,1),(1,1,1),(4,1,6),(2,1,2),(1,2,1),(2,2,2),(4,2,4);
